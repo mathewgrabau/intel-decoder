@@ -13,6 +13,6 @@ if /i "%~2"==".asm" (
     echo Skipping .asm file: %~1 
 ) else (
     echo Processing file: %~1
-    ..\src\bin\x64\Debug\idecode.exe %~1 > %~1.out.asm
+    ..\src\bin\idecode.exe %~1 > %~1.out.asm
 )
 goto :eof
